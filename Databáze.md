@@ -1,3 +1,5 @@
+Poznámky k uložení dat; viz též [starší diskuzi v Jiře](https://cesko-digital.atlassian.net/browse/PD-163).
+
 # Airtable
 
 Aktuálně máme strukturovaná data (projekty, eventy, hledané role, …) uložená v Airtable, odkud se při každém překladu webu stahují.
